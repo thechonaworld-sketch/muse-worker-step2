@@ -1,0 +1,81 @@
+{
+  "job_id": "746600c9-cf5b-487f-b403-f3b41b9330c2",
+  "title": "Automatic Pipeline Test",
+  "duration_seconds": 10,
+  "aspect_ratio": "16:9",
+  "resolution": "1280x720",
+  "fps": 24,
+  "scene_count": 2,
+  "assets_scanned": 0,
+  "matched_scenes": 0,
+  "missing_scenes": 2,
+  "scenes": [
+    {
+      "scene_number": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 5.185,
+      "duration_seconds": 5.185,
+      "narration": "The modern economy is changing rapidly. Technology is transforming how people work and earn.",
+      "visual_prompt": "Create a cinematic documentary visual for a documentary video. Video title: Automatic Pipeline Test. Scene context: The modern economy is changing rapidly. Technology is transforming how people work and earn.. Shot composition: wide establishing shot. Camera movement: slow cinematic push-in. Aspect ratio: 16:9. Language context: English. Create imagery that visually communicates the narration. Maintain visual continuity with the overall video. No random unrelated subjects, no watermarks, no unwanted text or captions.",
+      "visual": {
+        "status": "missing_asset",
+        "selected_asset": null,
+        "asset_type": null,
+        "match_score": 0,
+        "alternatives": []
+      },
+      "render_status": "passed",
+      "audio_status": "generated",
+      "visual_status": "procedural_fallback",
+      "audio": {
+        "scene_number": 1,
+        "narration": "The modern economy is changing rapidly. Technology is transforming how people work and earn.",
+        "start_seconds": 0.0,
+        "end_seconds": 5.185,
+        "target_duration": 5.185,
+        "original_speech_duration": 6.5577,
+        "tempo_factor": 1.2647,
+        "audio_file": "/data/data/com.termux/files/home/muse-worker/assets/audio/746600c9-cf5b-487f-b403-f3b41b9330c2/scene_001.wav",
+        "status": "generated",
+        "sample_rate": 48000,
+        "channels": 2
+      }
+    },
+    {
+      "scene_number": 2,
+      "start_seconds": 5.185,
+      "end_seconds": 10.0,
+      "duration_seconds": 4.815,
+      "narration": "Behind every major economic shift, there are hidden systems shaping our everyday lives.",
+      "visual_prompt": "Create a cinematic documentary visual for a documentary video. Video title: Automatic Pipeline Test. Scene context: Behind every major economic shift, there are hidden systems shaping our everyday lives.. Shot composition: medium contextual shot. Camera movement: gentle lateral tracking. Aspect ratio: 16:9. Language context: English. Create imagery that visually communicates the narration. Maintain visual continuity with the overall video. No random unrelated subjects, no watermarks, no unwanted text or captions.",
+      "visual": {
+        "status": "missing_asset",
+        "selected_asset": null,
+        "asset_type": null,
+        "match_score": 0,
+        "alternatives": []
+      },
+      "render_status": "passed",
+      "audio_status": "generated",
+      "visual_status": "procedural_fallback",
+      "audio": {
+        "scene_number": 2,
+        "narration": "Behind every major economic shift, there are hidden systems shaping our everyday lives.",
+        "start_seconds": 5.185,
+        "end_seconds": 10.0,
+        "target_duration": 4.815,
+        "original_speech_duration": 6.1251,
+        "tempo_factor": 1.2721,
+        "audio_file": "/data/data/com.termux/files/home/muse-worker/assets/audio/746600c9-cf5b-487f-b403-f3b41b9330c2/scene_002.wav",
+        "status": "generated",
+        "sample_rate": 48000,
+        "channels": 2
+      }
+    }
+  ],
+  "renderer_status": "passed",
+  "audio_status": "generated",
+  "audio_file": "/data/data/com.termux/files/home/muse-worker/assets/audio/746600c9-cf5b-487f-b403-f3b41b9330c2/narration.wav",
+  "audio_manifest": "/data/data/com.termux/files/home/muse-worker/assets/audio/746600c9-cf5b-487f-b403-f3b41b9330c2/audio_manifest.json",
+  "final_output": "/data/data/com.termux/files/home/muse-worker/completed/746600c9-cf5b-487f-b403-f3b41b9330c2.mp4"
+}

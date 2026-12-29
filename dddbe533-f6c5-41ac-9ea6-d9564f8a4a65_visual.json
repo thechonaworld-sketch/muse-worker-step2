@@ -1,0 +1,112 @@
+{
+  "job_id": "dddbe533-f6c5-41ac-9ea6-d9564f8a4a65",
+  "title": "Automatic Visual Pipeline Test",
+  "duration_seconds": 30,
+  "aspect_ratio": "16:9",
+  "resolution": "1920x1080",
+  "fps": 30,
+  "scene_count": 3,
+  "assets_scanned": 0,
+  "matched_scenes": 0,
+  "missing_scenes": 3,
+  "scenes": [
+    {
+      "scene_number": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 8.75,
+      "duration_seconds": 8.75,
+      "narration": "Digital money is changing the global economy.",
+      "visual_prompt": "Create a cinematic documentary visual for a documentary video. Video title: Automatic Visual Pipeline Test. Scene context: Digital money is changing the global economy.. Shot composition: wide establishing shot. Camera movement: slow cinematic push-in. Aspect ratio: 16:9. Language context: English. Create imagery that visually communicates the narration. Maintain visual continuity with the overall video. No random unrelated subjects, no watermarks, no unwanted text or captions.",
+      "visual": {
+        "status": "missing_asset",
+        "selected_asset": null,
+        "asset_type": null,
+        "match_score": 0,
+        "alternatives": []
+      },
+      "render_status": "passed",
+      "audio_status": "generated",
+      "visual_status": "procedural_fallback",
+      "audio": {
+        "scene_number": 1,
+        "narration": "Digital money is changing the global economy.",
+        "start_seconds": 0.0,
+        "end_seconds": 8.75,
+        "target_duration": 8.75,
+        "original_speech_duration": 3.0897,
+        "tempo_factor": 1.0,
+        "audio_file": "/data/data/com.termux/files/home/muse-worker/assets/audio/dddbe533-f6c5-41ac-9ea6-d9564f8a4a65/scene_001.wav",
+        "status": "generated",
+        "sample_rate": 48000,
+        "channels": 2
+      }
+    },
+    {
+      "scene_number": 2,
+      "start_seconds": 8.75,
+      "end_seconds": 20.0,
+      "duration_seconds": 11.25,
+      "narration": "Banks and financial institutions are adapting to new technology.",
+      "visual_prompt": "Create a cinematic documentary visual for a documentary video. Video title: Automatic Visual Pipeline Test. Scene context: Banks and financial institutions are adapting to new technology.. Shot composition: medium contextual shot. Camera movement: gentle lateral tracking. Aspect ratio: 16:9. Language context: English. Create imagery that visually communicates the narration. Maintain visual continuity with the overall video. No random unrelated subjects, no watermarks, no unwanted text or captions.",
+      "visual": {
+        "status": "missing_asset",
+        "selected_asset": null,
+        "asset_type": null,
+        "match_score": 0,
+        "alternatives": []
+      },
+      "render_status": "passed",
+      "audio_status": "generated",
+      "visual_status": "procedural_fallback",
+      "audio": {
+        "scene_number": 2,
+        "narration": "Banks and financial institutions are adapting to new technology.",
+        "start_seconds": 8.75,
+        "end_seconds": 20.0,
+        "target_duration": 11.25,
+        "original_speech_duration": 4.6464,
+        "tempo_factor": 1.0,
+        "audio_file": "/data/data/com.termux/files/home/muse-worker/assets/audio/dddbe533-f6c5-41ac-9ea6-d9564f8a4a65/scene_002.wav",
+        "status": "generated",
+        "sample_rate": 48000,
+        "channels": 2
+      }
+    },
+    {
+      "scene_number": 3,
+      "start_seconds": 20.0,
+      "end_seconds": 30.0,
+      "duration_seconds": 10.0,
+      "narration": "The future of finance is becoming increasingly digital.",
+      "visual_prompt": "Create a cinematic documentary visual for a documentary video. Video title: Automatic Visual Pipeline Test. Scene context: The future of finance is becoming increasingly digital.. Shot composition: close-up detail shot. Camera movement: subtle camera drift. Aspect ratio: 16:9. Language context: English. Create imagery that visually communicates the narration. Maintain visual continuity with the overall video. No random unrelated subjects, no watermarks, no unwanted text or captions.",
+      "visual": {
+        "status": "missing_asset",
+        "selected_asset": null,
+        "asset_type": null,
+        "match_score": 0,
+        "alternatives": []
+      },
+      "render_status": "passed",
+      "audio_status": "generated",
+      "visual_status": "procedural_fallback",
+      "audio": {
+        "scene_number": 3,
+        "narration": "The future of finance is becoming increasingly digital.",
+        "start_seconds": 20.0,
+        "end_seconds": 30.0,
+        "target_duration": 10.0,
+        "original_speech_duration": 3.7608,
+        "tempo_factor": 1.0,
+        "audio_file": "/data/data/com.termux/files/home/muse-worker/assets/audio/dddbe533-f6c5-41ac-9ea6-d9564f8a4a65/scene_003.wav",
+        "status": "generated",
+        "sample_rate": 48000,
+        "channels": 2
+      }
+    }
+  ],
+  "renderer_status": "passed",
+  "audio_status": "generated",
+  "audio_file": "/data/data/com.termux/files/home/muse-worker/assets/audio/dddbe533-f6c5-41ac-9ea6-d9564f8a4a65/narration.wav",
+  "audio_manifest": "/data/data/com.termux/files/home/muse-worker/assets/audio/dddbe533-f6c5-41ac-9ea6-d9564f8a4a65/audio_manifest.json",
+  "final_output": "/data/data/com.termux/files/home/muse-worker/completed/dddbe533-f6c5-41ac-9ea6-d9564f8a4a65.mp4"
+}
